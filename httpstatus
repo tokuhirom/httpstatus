@@ -96,17 +96,17 @@ my %StatusCode = (
     509 => 'Bandwidth Limit Exceeded (Apache Web Server/cPanel)', # unofficial
     510 => 'Not Extended',                    # RFC 2774
     511 => 'Network Authentication Required', # RFC 6585
-    520 => 'Unknown Error (Cloudfare)',       # unofficial
-    521 => 'Web Server Is Down (Cloudfare)',  # unofficial
-    522 => 'Connection Timed Out (Cloudfare)',# unofficial
-    523 => 'Origin Is Unreachable (Cloudfare)', # unofficial
-    524 => 'A Timeout Occurred (Cloudfare)',  # unofficial
-    525 => 'SSL Handshake Failed (Cloudfare)',# unofficial
-    526 => 'Invalid SSL Certificate (Cloudfare)', # unofficial
-    527 => 'Railgun Error (Cloudfare)',       # unofficial
+    520 => 'Unknown Error (Cloudflare)',       # unofficial
+    521 => 'Web Server Is Down (Cloudflare)',  # unofficial
+    522 => 'Connection Timed Out (Cloudflare)',# unofficial
+    523 => 'Origin Is Unreachable (Cloudflare)', # unofficial
+    524 => 'A Timeout Occurred (Cloudflare)',  # unofficial
+    525 => 'SSL Handshake Failed (Cloudflare)',# unofficial
+    526 => 'Invalid SSL Certificate (Cloudflare)', # unofficial
+    527 => 'Railgun Error (Cloudflare)',       # unofficial
     530 => [
         'Site is frozen (Pantheon)',          # unofficial
-        'Origin DNS Error (Cloudfare)',       # unofficial
+        'Origin DNS Error (Cloudflare)',       # unofficial
     ],
     598 => 'Network read timeout error (unofficial)', # unofficial
 );
