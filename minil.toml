@@ -1,0 +1,6 @@
+name = "App-httpstatus"
+badges = ["github-actions/test.yml"]
+module_maker = "ModuleBuildTiny"
+static_install = "auto"
+readme_from = "script/httpstatus"
+authors = ["Tokuhiro Matsuno <tokuhirom AAJKLFJEF@ GMAIL COM>"]

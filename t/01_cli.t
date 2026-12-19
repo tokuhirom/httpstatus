@@ -3,7 +3,7 @@ use warnings;
 use Test::More;
 use File::Spec;
 
-my $script = File::Spec->catfile('.', 'httpstatus');
+my $script = File::Spec->catfile('script', 'httpstatus');
 
 sub run {
     my @args = @_;
