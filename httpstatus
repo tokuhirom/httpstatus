@@ -112,35 +112,38 @@ my %StatusCode = (
     598 => 'Network read timeout error (unofficial)', # unofficial
 );
 
+sub message_of {
+    my $code = shift;
+    my $msg = $StatusCode{$code};
+    return ref $msg ? join("; ", @$msg) : $msg;
+}
+
 if (@ARGV==1) {
     my $key = shift @ARGV;
-    if (my $msg = $StatusCode{$key}) {
+    if (exists $StatusCode{$key}) {
         # httpstatus 403
         # httpstatus 500
-        printf "%s\n", (ref $msg ? join("; ", @$msg) : $msg);
+        printf "%s\n", message_of($key);
     } elsif ($key =~ /^[12345]/) {
         # httpstatus 4
         # httpstatus 40
         for (sort keys %StatusCode) {
             next unless /^$key/;
-            my $msg = $StatusCode{$_};
-            print "$_ ", (ref $msg ? join("; ", @$msg) : $msg), "\n";
+            print "$_ ", message_of($_), "\n";
         }
     } else {
         # httpstatus Bad
         # httpstatus Forbidden
         for (sort keys %StatusCode) {
-            my $msg = $StatusCode{$_};
-            my $msg_str = (ref $msg ? join("; ", @$msg) : $msg);
-            next unless $msg_str =~ /$key/i;
-            print "$_ $msg_str\n";
+            my $msg = message_of($_);
+            next unless $msg =~ /$key/i;
+            print "$_ $msg\n";
         }
     }
 } else {
     # List all http status
     for (sort keys %StatusCode) {
-        my $msg = $StatusCode{$_};
-        print "$_ ", (ref $msg ? join("; ", @$msg) : $msg), "\n";
+        print "$_ ", message_of($_), "\n";
     }
 }
 
