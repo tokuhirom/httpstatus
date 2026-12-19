@@ -1,7 +1,11 @@
 Revision history for Perl extension App::httpstatus
 
-Unreleased
+{{$NEXT}}
 
+    - Require Perl 5.24 or later (the Perl toolchain minimum).
+    - CI: test on Perl 5.44, 5.42 and 5.24.
+    - Packaging: migrated from ShipIt to Minilla. The httpstatus script moved
+      to script/httpstatus.
     - Keyword search is now case-insensitive (perlancar++)
     - Add new codes: 103, 226, 306, 308, 421, 451, 508 (perlancar++)
     - Add unofficial codes from Wikipedia (nginx, Cloudflare, IIS, AWS ELB, etc.)
