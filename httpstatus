@@ -3,6 +3,7 @@ use strict;
 use warnings;
 
 # taken from https://metacpan.org/source/GAAS/HTTP-Message-6.06/lib/HTTP/Status.pm
+# and https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 my %StatusCode = (
     100 => 'Continue',
     101 => 'Switching Protocols',
@@ -73,8 +74,8 @@ my %StatusCode = (
         'Unavailable For Legal Reasons',      # RFC 7725
         'Redirect (IIS)',                     # unofficial
     ],
-    460 => '(AWS Elastic Load Balancer)',     # unofficial
-    463 => '(AWS Elastic Load Balancer)',     # unofficial
+    460 => 'Client Closed Connection Before Idle Timeout (AWS Elastic Load Balancer)', # unofficial
+    463 => 'Too Many IP Addresses in X-Forwarded-For (AWS Elastic Load Balancer)',     # unofficial
     494 => 'Request header too large (nginx)',# unofficial
     495 => 'SSL Certificate Error (nginx)',   # unofficial
     496 => 'SSL Certificate Required (nginx)',# unofficial
