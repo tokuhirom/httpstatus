@@ -178,6 +178,9 @@ httpstatus - Display HTTP status code information
     416 Request Range Not Satisfiable
     417 Expectation Failed
     418 I'm a teapot
+    419 Page Expired (Laravel Framework)
+    420 Enhance Your Calm (Twitter); Method Failure (Spring Framework)
+    421 Misdirected Request
     422 Unprocessable Entity
     423 Locked
     424 Failed Dependency
@@ -185,8 +188,21 @@ httpstatus - Display HTTP status code information
     426 Upgrade Required
     428 Precondition Required
     429 Too Many Requests
+    430 Request Header Fields Too Large (Shopify)
     431 Request Header Fields Too Large
-    449 Retry with
+    440 Login Time-out (IIS)
+    444 No Response (nginx)
+    449 Retry with (IIS)
+    450 Blocked by Windows Parental Controls (Microsoft)
+    451 Unavailable For Legal Reasons; Redirect (IIS)
+    460 Client Closed Connection Before Idle Timeout (AWS Elastic Load Balancer)
+    463 Too Many IP Addresses in X-Forwarded-For (AWS Elastic Load Balancer)
+    494 Request header too large (nginx)
+    495 SSL Certificate Error (nginx)
+    496 SSL Certificate Required (nginx)
+    497 HTTP Request Sent to HTTPS Port (nginx)
+    498 Invalid Token (ArcGIS)
+    499 Token Required (ArcGIS); Client Closed Request (nginx)
 
     # List 40x status
     % httpstatus 40
@@ -207,8 +223,12 @@ httpstatus - Display HTTP status code information
     % httpstatus 403
     Forbidden
 
-    # grep status messages
-    % httpstatus Bad
+    # Some codes have more than one meaning
+    % httpstatus 499
+    Token Required (ArcGIS); Client Closed Request (nginx)
+
+    # grep status messages (case-insensitive)
+    % httpstatus bad
     400 Bad Request
     502 Bad Gateway
 
